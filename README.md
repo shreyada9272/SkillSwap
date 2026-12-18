@@ -198,10 +198,10 @@ cp .env.example .env
 npm install
 npm run seed
 ```
-This creates demo students (Rahul, Priya, Amit, Sneha, Vikram, Ananya) with
-realistic teach/learn skills, an admin account, and a live demonstration of
-the waitlist feature (nobody teaches "Machine Learning" yet). All student
-accounts use password `Password123`; the admin uses `Admin123`.
+This creates demo student accounts (Rahul, Priya, Amit, Sneha, Vikram,
+Ananya), an admin account, realistic teaching and learning skills, and a
+demonstration of the waiting-list feature. Demo login credentials are
+configured by the seed script and should only be used in local development.
 
 ### 4. Start the API
 ```bash
