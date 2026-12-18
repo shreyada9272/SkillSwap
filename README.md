@@ -244,9 +244,11 @@ Import `docs/skillswap.postman_collection.json` into Postman. It includes a
 
 ## 11. Screenshots
 
-_Add screenshots of the running application here before submitting: landing
-page, dashboard, find partners with match scores, match details, requests,
-connections, sessions, admin dashboard._
+### Home Page
+
+![SkillSwap Home Page](screenshots/Homepage.png)
+
+
 
 ## 12. Future Improvements
 
