@@ -257,6 +257,3 @@ Screenshots of the SkillSwap application are available in the [`screenshots`](sc
 - Search relevance tuning and full-text skill search
 - Rate limiting and refresh tokens for the auth flow
 - Automated test suite (Jest + Supertest) covering the cases in `docs/skillswap.postman_collection.json`
-
-See `INTERVIEW_PREPARATION.md` for a deeper, interview-oriented walkthrough
-of every architectural decision.
