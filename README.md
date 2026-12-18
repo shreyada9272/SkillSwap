@@ -1,5 +1,19 @@
 # SkillSwap — Peer-to-Peer Skill Learning & Exchange Platform
 
+**SkillSwap** is a peer-to-peer learning platform where users can teach skills they know and learn skills they want to develop by connecting with other learners.
+
+Unlike traditional learning platforms, SkillSwap encourages mutual skill exchange, allowing users to learn from each other through a structured connection and session-based system.
+
+**Key Highlights:**
+- Find learning partners based on skills.
+- Discover relevant matches using a rule-based matching algorithm.
+- Send and manage learning requests.
+- Connect with other users and schedule learning sessions.
+- Rate and review completed sessions.
+- Manage platform activities through an admin dashboard.
+
+**Built with:** HTML, CSS, JavaScript, Node.js, Express.js, and MySQL.
+
 ## 1. Problem Statement
 
 Most "learning platforms" (YouTube, Udemy, Coursera) are one-way: an expert
