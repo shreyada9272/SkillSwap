@@ -246,7 +246,7 @@ Import `docs/skillswap.postman_collection.json` into Postman. It includes a
 
 ### Home Page
 
-![SkillSwap Home Page](screenshots/screenshots/Screenshot 2026-12-18 224155.png)
+![SkillSwap Home Page](screenshots/Screenshot 2026-12-18 224155.png)
 
 
 
