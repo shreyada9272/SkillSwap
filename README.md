@@ -244,10 +244,7 @@ Import `docs/skillswap.postman_collection.json` into Postman. It includes a
 
 ## 11. Screenshots
 
-### Home Page
-
-screenshots/Screenshot 2026-12-18 224155.png
-
+Screenshots of the SkillSwap application are available in the [`screenshots`](screenshots/) folder.
 
 
 ## 12. Future Improvements
